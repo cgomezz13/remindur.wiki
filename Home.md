@@ -8,4 +8,4 @@ Remindur is a clone of Remember The Milk, which is an online To-do list and task
 * [Database Schema](https://github.com/cgomezz13/remindur/wiki/Database-Schema)
 * [Routes](https://github.com/cgomezz13/remindur/wiki/Routes)
 * [Sample State](https://github.com/cgomezz13/remindur/wiki/Sample-State)
-* [Component Hierarchy with Wireframes](https://github.com/cgomezz13/remindur/wiki/Component-Hierarchy-with-Wireframes)`
+* [Component Hierarchy with Wireframes](https://github.com/cgomezz13/remindur/wiki/Component-Hierarchy-with-Wireframes)
