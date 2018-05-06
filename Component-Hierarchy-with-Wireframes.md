@@ -27,7 +27,7 @@
 + `ChirpShowContainer`
   + `ChirpShow`
 
-[[/images/remindur_task_page.png]]
+[[/images/remindur_login_page.png]]
 
 ---
 
