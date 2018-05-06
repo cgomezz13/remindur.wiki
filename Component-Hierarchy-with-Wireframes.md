@@ -27,7 +27,7 @@
 + `ChirpShowContainer`
   + `ChirpShow`
 
-![chirp-show](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_show_chirp_page.png)
+[[/images/remindur_task_page.png]]
 
 ---
 
