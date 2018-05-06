@@ -1,5 +1,6 @@
 # Bluebird Sample State
 
+```js
 {
   entities: {
     user: {
@@ -51,3 +52,4 @@
   },
   session: { id: 20 }
 }
+```
