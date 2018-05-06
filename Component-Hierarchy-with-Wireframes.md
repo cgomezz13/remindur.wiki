@@ -10,7 +10,7 @@
 + `SessionFormContainer`
   + `SessionForm`
 
-![home page](/images/remindur_home_page.png
+![home page](/images/remindur_home_page.png)
 ![session-form][/images/remindur_home_page.png)
 
 ---
