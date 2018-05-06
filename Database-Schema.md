@@ -17,7 +17,6 @@ column name | data type | details
 id          | integer   | not null, primary key
 body        |  string   | not null
 completed   | boolean   | not null
-author_id   | integer   | not null, foreign key (references users), indexed
 list_id     | integer   | optional
 
 ## List
