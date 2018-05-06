@@ -19,7 +19,7 @@
   + `ChirpIndex` (can be reused!)
     + `ChirpIndexItem`
 
-[[/images/remindur_login_page]]
+[[/images/remindur_login_page.png]]
 
 ---
 
