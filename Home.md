@@ -1,6 +1,7 @@
-Welcome to the remindur wiki!
+## Welcome to the remindur wiki!
+Remindur is a clone of Remember The Milk, which is an online To-do list and task management provider.
 
-## Remindur Documents
+###  Remindur Documents
 
 * [MVP List](https://github.com/cgomezz13/remindur/wiki/MVP-List)
 * [Database Schema](https://github.com/cgomezz13/remindur/wiki/Database-Schema)
