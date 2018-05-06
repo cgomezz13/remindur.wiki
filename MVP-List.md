@@ -1,5 +1,3 @@
-Remindur is a clone of Remember The Milk, which is an online To-do list and task management provider.
-
 ### 1. Hosting on Heroku
 
 ### 2. Home Page, New account creation, Log in & Demo log in
