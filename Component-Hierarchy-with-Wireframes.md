@@ -10,7 +10,7 @@
 + `SessionFormContainer`
   + `SessionForm`
 
-![session-form](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_session_page.png)
+![session-form](/images/remindur_home_page.png)
 
 ---
 
