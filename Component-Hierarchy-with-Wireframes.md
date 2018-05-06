@@ -19,7 +19,7 @@
   + `ChirpIndex` (can be reused!)
     + `ChirpIndexItem`
 
-![dashboard](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_dashboard_page.png)
+[[/images/remindur_login_page]]
 
 ---
 
