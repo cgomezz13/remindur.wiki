@@ -13,18 +13,16 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the user information for the User Search feature
++ `GET /api/users` - returns the user information for the user log in
 + `POST /api/users` - sign up
 
-### `chirps`
-+ `GET /api/chirps` - returns relevant chirps (filtered by `data`/`params`)
-+ `GET /api/chirps/:id` - returns chirp
-+ `POST /api/chirps` - creates a chirp
-+ `PATCH /api/chirps/:id` - edit a chirp
-+ `DELETE /api/chirps/:id` - remove a chirp
+### `tasks`
++ `GET /api/tasks` - returns all of user's tasks
++ `GET /api/tasks/:id` - returns a task
++ `POST /api/tasks` - creates a new task
++ `PATCH /api/tasks/:id` - edit a task
++ `DELETE /api/tasks/:id` - remove a task
 
-### `likes`
-+ `POST /api/likes` - like a chirp
-+ `DELETE /api/likes` - unlike a chirp
-
-Note: likes does not include a `GET` route because these routes will render `'api/chirps/show'`. See [Sample State](https://github.com/appacademy/bluebird/wiki/sample-state).
+### `lists`
++ `POST /api/lists` - create a new list
++ `DELETE /api/lists` - remove a list
