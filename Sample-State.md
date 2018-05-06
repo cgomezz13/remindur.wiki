@@ -1,4 +1,4 @@
-# Bluebird Sample State
+# Remindur Sample State
 
 ```js
 {
