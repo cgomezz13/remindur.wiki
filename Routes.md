@@ -12,17 +12,17 @@
 
 ## API Endpoints
 
-### `users`
+### Users
 + `GET /api/users` - returns the user information for the user log in
 + `POST /api/users` - sign up
 
-### `tasks`
+### Tasks
 + `GET /api/tasks` - returns all of user's tasks
 + `GET /api/tasks/:id` - returns a task
 + `POST /api/tasks` - creates a new task
 + `PATCH /api/tasks/:id` - edit a task
 + `DELETE /api/tasks/:id` - remove a task
 
-### `lists`
+### Lists
 + `POST /api/lists` - create a new list
 + `DELETE /api/lists` - remove a list
