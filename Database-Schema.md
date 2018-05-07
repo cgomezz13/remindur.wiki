@@ -17,7 +17,7 @@ column name | data type | details
 id          | integer   | not null, primary key
 body        |  string   | not null
 completed   | boolean   | not null
-list_id     | integer   | optional
+list_id     | integer   | optional (references list)
 
 ## List
 column name | data type | details
