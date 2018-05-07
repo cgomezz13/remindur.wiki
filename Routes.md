@@ -1,5 +1,11 @@
 # Bluebird Routes
 
+## HTML
++ `GET /` - StaticPagesController#root
+
+---
+
+
 ## Frontend Routes
 + `/` - homepage
 + `/login`
