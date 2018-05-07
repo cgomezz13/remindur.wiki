@@ -43,5 +43,3 @@
 + `UserSearchIndexContainer`
   + `UserSearchIndex`
     + `UserSearchIndexItem`
-
-![user-search](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_user_search.png)
