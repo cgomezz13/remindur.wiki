@@ -8,20 +8,23 @@
         id: 1,
         body: "Get some sun!",
         completed: false,
-        list_id: null
+        due_date: null,
+        list_id: null,
         // it is optional, task does not have to belong to a list
       },
        2: {
         id: 2,
         body: "Get some pasta",
         completed: false,
-        list_id: 1
+        due_date: 06/01/2018,
+        list_id: 1,
         // it is optional, task does not have to belong to a list
       },
        3: {
         id: 3,
         body: "Buy more rice",
         completed: true,
+        due_date: 06/01/2018,
         list_id: 1
         // it is optional, task does not have to belong to a list
       }
