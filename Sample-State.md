@@ -3,16 +3,6 @@
 ```js
 {
   entities: {
-    user: {
-      1: {
-        id: 1,
-        Fname: "Cindy",
-        Lname: "Gomez",
-        email: "email@email.com",
-        username: "cindygomez",
-        author_id: 11,
-      },
-    },
     tasks: {
        1: {
         id: 1,
@@ -50,6 +40,12 @@
     login: ["Incorrect username/password combination"],
     taskForm: ["Task body cannot be blank"],
   },
-  session: { id: 20 }
+  session: {
+        id: 1,
+        Fname: "Cindy",
+        Lname: "Gomez",
+        email: "email@email.com",
+        username: "cindygomez"
+    }
 }
 ```
