@@ -33,5 +33,3 @@
   + `ChirpForm`
 
 [[/images/remindur_list_page.png]]
-
----
