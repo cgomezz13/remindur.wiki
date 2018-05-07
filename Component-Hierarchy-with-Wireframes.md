@@ -35,7 +35,7 @@
 + `ChirpFormContainer`
   + `ChirpForm`
 
-![chirp-form](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_chirp_form_page.png)
+[[/images/remindur_list_page.png]]
 
 ---
 
