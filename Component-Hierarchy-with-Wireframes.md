@@ -34,6 +34,9 @@
 ---
 
 ## List Page
+* Route: `/#/tasks/:taskId` if a 'task' is selected
+* Route: `/#/list/:listId/:taskId` if a 'task' is selected from a particular 'list'
+
 + `ListShowContainer`
   + `ListShow`
     + `TaskShow`
