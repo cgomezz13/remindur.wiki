@@ -1,23 +1,13 @@
 # Bluebird Component Hierarchy
 
-## General
-+ `App`
-  + `NavBar`
-  + `MainPage` (all other Components are rendered inside here)
-  + `Footer`
+## Home Page
 
-## Session Form
-+ `SessionFormContainer`
-  + `SessionForm`
 
 [[/images/remindur_home_page.png]]
 
 ---
 
-## Dashboard / Profile
-+ `ChirpIndexContainer` / `ProfileIndexContainer`
-  + `ChirpIndex` (can be reused!)
-    + `ChirpIndexItem`
+## Log In Page
 
 [[/images/remindur_login_page.png]]
 
