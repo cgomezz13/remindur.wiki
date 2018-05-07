@@ -28,7 +28,6 @@
 
 ## Main Page
 
----
 + App
   + NavBar
     + Search Bar
