@@ -21,15 +21,16 @@
 ---
 
 ## Task Page
-+ `ChirpShowContainer`
-  + `ChirpShow`
++ `TaskShowContainer`
+  + `TaskShow`
 
 [[/images/remindur_task.png]]
 
 ---
 
 ## List Page
-+ `ChirpFormContainer`
-  + `ChirpForm`
++ `ListShowContainer`
+  + `ListShow`
+    + `TaskShow`
 
 [[/images/remindur_list_page.png]]
