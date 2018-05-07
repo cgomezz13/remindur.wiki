@@ -28,8 +28,7 @@
     lists: {
       1: {
         id: 11,
-        title: "Shopping",
-        task_ids: [2,3]
+        title: "Shopping"
       }
     }
   },
