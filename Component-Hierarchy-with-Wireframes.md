@@ -33,3 +33,4 @@
     + `TaskShow`
 
 [[/images/remindur_list_page.png]]
+[[/images/remindur_new_show.png]]
