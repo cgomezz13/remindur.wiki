@@ -1,16 +1,16 @@
 # Bluebird Component Hierarchy
 
 ## Home Page
+* Nav Bar
 
 
 [[/images/remindur_home_page.png]]
 
 ---
 
-## Log In Page
+## Sign Up Page
 
 [[/images/remindur_login_page.png]]
-remindur_login.png
 
 ---
 
@@ -20,7 +20,7 @@ remindur_login.png
 
 ---
 
-## Chirp Show
+## Task Page
 + `ChirpShowContainer`
   + `ChirpShow`
 
@@ -28,15 +28,10 @@ remindur_login.png
 
 ---
 
-## Chirp Form
+## List Page
 + `ChirpFormContainer`
   + `ChirpForm`
 
 [[/images/remindur_list_page.png]]
 
 ---
-
-## User Search
-+ `UserSearchIndexContainer`
-  + `UserSearchIndex`
-    + `UserSearchIndexItem`
