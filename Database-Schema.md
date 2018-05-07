@@ -15,8 +15,10 @@ session_token   | string    | not null, indexed, unique
 column name | data type | details
 ------------|-----------|-----------------------
 id          | integer   | not null, primary key
-body        |  string   | not null
+body        | text      | not null
+due_date    | date      | optional
 completed   | boolean   | not null
+note        | text      | optional
 list_id     | integer   | optional (references list)
 
 ## List
