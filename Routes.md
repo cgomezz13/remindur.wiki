@@ -24,6 +24,10 @@
 + `GET /api/users` - returns the user information for the user log in
 + `POST /api/users` - sign up
 
+### Session
++ `POST /api/session` - log in user
++ `DELETE /api/session` - log out user
+
 ### Tasks
 + `GET /api/tasks` - returns all of user's tasks
 + `GET /api/tasks/:id` - returns a task
