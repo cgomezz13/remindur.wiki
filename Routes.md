@@ -12,9 +12,8 @@
 + `/signup`
 + `/tasks` - all of user's tasks, homepage
 + `/tasks/today` - task due that day 
-+ `/list` (view tasks belonging to particular list) AND `/tasks` (when highlight particular task from main all task page
 + `/tasks` AND `/list` (view tasks belonging to particular list)
-  + `/:taskId` - when highlight particular task from specific list page
+  + `/:taskId` - when highlight particular task 
 + `/tasks` (all of user's tasks, homepage) AND `/list/:listId` (view tasks belonging to particular list)
   + `/completed` - to see all completed tasks
 
