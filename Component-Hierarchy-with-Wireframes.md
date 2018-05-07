@@ -10,6 +10,13 @@
 ## Log In Page
 
 [[/images/remindur_login_page.png]]
+remindur_login.png
+
+---
+
+## Log In Page
+
+[[/images/remindur_login.png]]
 
 ---
 
