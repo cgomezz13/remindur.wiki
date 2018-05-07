@@ -1,4 +1,4 @@
-# Bluebird Routes
+# Remindur Routes
 
 ## HTML
 + `GET /` - StaticPagesController#root
@@ -32,5 +32,7 @@
 + `DELETE /api/tasks/:id` - remove a task
 
 ### Lists
++ `GET /api/lists/:id` - returns a list and all of its tasks
 + `POST /api/lists` - create a new list
++ `PATCH /api/lists/:id` - rename a list
 + `DELETE /api/lists` - remove a list
