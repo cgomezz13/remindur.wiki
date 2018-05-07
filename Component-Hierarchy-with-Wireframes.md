@@ -1,7 +1,6 @@
 # Bluebird Component Hierarchy
 
 ## Home Page
-* Nav Bar
 
 
 [[/images/remindur_home_page.png]]
