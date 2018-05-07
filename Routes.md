@@ -4,9 +4,11 @@
 + `/` - homepage
 + `/login`
 + `/signup`
-+ `/tasks` - all of user's tasks
-+ `/task/:taskId/edit` - edit a task
++ `/tasks` - all of user's tasks, homepage
++ `/tasks/:taskId` - when highlight particular task from main all task page
++ `/tasks/today` - task due that day 
 + `/list/:listId` - view tasks belonging to particular list
++ `/list/:listId/:taskId` - when highlight particular task from specific list page
 
 ---
 
