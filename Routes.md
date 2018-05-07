@@ -16,9 +16,7 @@
 + `/list/:listId` - view tasks belonging to particular list
 + `/list/:listId/:taskId` - when highlight particular task from specific list page
 
-* 
-+ `/tasks` - all of user's tasks, homepage
-+ `/list/:listId` - view tasks belonging to particular list
++ `/tasks` (all of user's tasks, homepage) and `/list/:listId` (view tasks belonging to particular list)
   + `/completed` - to see all completed tasks
 
 + `/tasks/completed` - all of the completed tasks from list of all tasks
