@@ -26,6 +26,15 @@
 
 ---
 
+## Main Page
+
+---
++ App
+  + NavBar
+    + Search Bar
+
+
+
 ## Task Page
 * Route: `/#/tasks` if 'tasks' is selected
 * Route: `/#/list/:listId` if a 'list' is selected
