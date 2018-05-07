@@ -11,12 +11,16 @@
 ## Sign Up Page
 * Route: `/#/signup`
 
++ Session Form
+
 [[/images/remindur_login_page.png]]
 
 ---
 
 ## Log In Page
 * Route: `/#/login`
+
++ Session Form
 
 [[/images/remindur_login.png]]
 
